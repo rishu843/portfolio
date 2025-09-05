@@ -1,0 +1,130 @@
+/* 🌑 Intro Section */
+.Intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100vh;
+    padding: 4rem 8%;
+    background: black;
+    color: white;
+    flex-wrap: wrap; /* makes it friendly on all screen sizes */
+}
+
+/* ✅ Left Content */
+.intro-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    max-width: 600px;
+}
+
+/* ✅ Hello */
+.hello {
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: yellow;
+}
+
+/* ✅ Name + Role */
+.introText {
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.introname {
+    color: cyan;
+}
+
+/* ✅ Paragraph */
+.introPara {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #ccc;
+    max-width: 500px;
+}
+
+/* ✅ Button */
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 2rem;
+    background: white;
+    color: black;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn img {
+    height: 1.3rem;
+    width: 1.3rem;
+    object-fit: contain;
+}
+
+.btn:hover {
+    background: yellow;
+    color: black;
+}
+
+/* ✅ Profile Image (Always Circle & Responsive) */
+.Intro img {
+    flex: 1;
+    max-width: 350px;   /* desktop max */
+    width: 100%;        /* take full width inside container */
+    height: auto;
+    aspect-ratio: 1/1;  /* keeps it square */
+    border-radius: 50%; /* circle */
+    object-fit: cover;  /* keeps proportions */
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+    margin: auto;
+}
+
+/* 📱 Responsive */
+@media (max-width: 900px) {
+    .Intro {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 3rem 5%;
+        gap: 2rem;
+    }
+
+    .intro-content {
+        align-items: center;
+    }
+
+    .introText {
+        font-size: 2.2rem;
+    }
+
+    .introPara {
+        font-size: 1rem;
+    }
+
+    .Intro img {
+        max-width: 250px; /* smaller circle on mobile */
+    }
+}
+
+@media screen and (max-width: 840px) {
+    .bg {
+       right: -10vw;
+    }
+
+    .intro-content {
+
+        font-size: 1rem;
+
+    }
+    .hello{
+        font-size: 4.5rem;
+    }
+}
+
+ 
